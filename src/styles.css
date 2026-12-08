@@ -1,0 +1,277 @@
+:root {
+  font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: #c9d1d9;
+  background-color: #0d1117;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0d1117;
+  color: #c9d1d9;
+}
+
+a {
+  color: #58a6ff;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.panel {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.search-form h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.search-form p {
+  margin: 8px 0 16px;
+  color: #8b949e;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  width: 100%;
+  background: #0d1117;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+button {
+  background: #238636;
+  color: #fff;
+  border: 1px solid #2ea043;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.token-field {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  color: #8b949e;
+}
+
+.profile-card {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+}
+
+.profile-card img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+
+.profile-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-title-row h2 {
+  margin: 0;
+}
+
+.pin-btn {
+  background: #1f6feb;
+  border-color: #388bfd;
+}
+
+.profile-meta {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #8b949e;
+  font-size: 0.95rem;
+}
+
+.favorites-panel h3 {
+  margin-top: 0;
+}
+
+.favorite-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.favorite-list button {
+  background: #21262d;
+  border-color: #30363d;
+}
+
+.stats-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.chart-panel h3,
+.calendar-panel h3 {
+  margin-top: 0;
+}
+
+.repo-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.repo-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.repo-card h4 {
+  margin: 0 0 8px;
+}
+
+.repo-card p {
+  margin: 0 0 12px;
+  color: #8b949e;
+  min-height: 44px;
+}
+
+.repo-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  color: #8b949e;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-flex;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.tag-default {
+  background: #30363d;
+}
+
+.tag-ts {
+  background: #1f6feb;
+}
+
+.tag-js {
+  background: #d29922;
+}
+
+.tag-python {
+  background: #3fb950;
+}
+
+.tag-java {
+  background: #bf8700;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(12px, 1fr));
+  gap: 4px;
+}
+
+.day-cell {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: #161b22;
+}
+
+.level-0 {
+  background: #161b22;
+}
+
+.level-1 {
+  background: #0e4429;
+}
+
+.level-2 {
+  background: #006d32;
+}
+
+.level-3 {
+  background: #26a641;
+}
+
+.level-4 {
+  background: #39d353;
+}
+
+.status-state h3 {
+  margin-top: 0;
+}
+
+.empty-repos {
+  color: #8b949e;
+}
+
+@media (max-width: 900px) {
+  .stats-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .search-row,
+  .repo-toolbar,
+  .profile-card {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card img {
+    width: 72px;
+    height: 72px;
+  }
+}

@@ -1,0 +1,27 @@
+Objective: Display GitHub user profiles and repositories.
+Technical Stack: React, GitHub REST API, Chart.js
+Features:
+
+Search GitHub users by username
+Display profile info (avatar, bio, location, followers, following)
+List repositories with stars, forks, language
+Repository search/filter within user
+Sort repos by stars, forks, or update date
+Language distribution pie chart
+Contribution calendar visualization
+Pin favorite profiles
+Dark theme matching GitHub
+
+UI Requirements:
+
+Profile card at top
+Repository cards in grid below
+Language tags with colors
+Stats visualization section
+Mobile-responsive
+
+API Endpoints:
+
+GET /users/:username
+GET /users/:username/repos
+GitHub API rate limiting handling
