@@ -1,5 +1,7 @@
 # GitHub Profile Viewer
 
+![GitHub profile viewer preview](./preview.png)
+
 React + TypeScript app for viewing GitHub profiles, repositories, language stats, and contributions.
 
 ## Features
